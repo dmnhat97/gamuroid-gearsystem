@@ -3,7 +3,7 @@
 
 #include "definitions.h"
 #include "log.h"
-#include "audio/emu2413/emu2413.h"
+#include "audio/emu2413/ym2413_adapter.h"
 
 class YM2413
 {

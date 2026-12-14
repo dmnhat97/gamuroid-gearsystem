@@ -99,3 +99,6 @@ platforms/libretro/libs/
 
 #GitHub Agentic Workflows
 .github/agents/agentic-workflows.md
+
+# Gamuroid build output
+/out/

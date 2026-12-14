@@ -1,4 +1,5 @@
 SOURCES_C   := $(SOURCE_DIR)/audio/emu2413/emu2413.c \
+               $(SOURCE_DIR)/audio/emu2413/ym2413_adapter.c \
                $(DEPS_DIR)/miniz/miniz.c
 
 SOURCES_CXX := $(CORE_DIR)/libretro.cpp \
